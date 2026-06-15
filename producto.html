@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TONATL - Nuestro Producto</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/tea.png">
+</head>
+<body>
+    <!-- Botón para modo oscuro/claro -->
+    <div class="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- Botón para regresar a inicio -->
+    <a href="index.html" class="back-to-home">
+        <i class="fas fa-arrow-left"></i> Volver al inicio
+    </a>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="Copia de logo.png" alt="TONATL Logo" class="logo-img">
+                <span class="logo-text">TONATL</span>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="#description" class="nav-link">Descripción</a>
+                <a href="#ingredients" class="nav-link">Ingredientes</a>
+                <a href="#benefits" class="nav-link">Beneficios</a>
+                <a href="#preparation" class="nav-link">Preparación</a>
+                <a href="proceso.html" class="nav-link btn-product">Proceso <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <button class="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section Producto -->
+    <section class="product-hero">
+        <div class="container">
+            <div class="product-hero-content">
+                <h1 class="product-hero-title animate-slide-up">Tizana Relajante Frutal</h1>
+                <p class="product-hero-subtitle animate-slide-up delay-1">La fusión perfecta de frutas, flores y bienestar</p>
+                <p class="product-hero-text animate-slide-up delay-2">Una infusión natural elaborada con una mezcla equilibrada de frutas deshidratadas, flores y especias. Su combinación ofrece un sabor dulce y aromático con notas florales y cítricas.</p>
+                <div class="product-hero-buttons animate-slide-up delay-3">
+                    <a href="#ingredients" class="btn-primary">Explorar Ingredientes</a>
+                    <a href="#benefits" class="btn-secondary">Descubrir Beneficios</a>
+                </div>
+            </div>
+            <div class="product-hero-image animate-float">
+                <div class="product-showcase">
+                    <div class="showcase-bg"></div>
+                    <div class="product-pack">
+                        <div class="pack-front">
+                            <img src="Copia de logo.png" alt="TONATL" class="pack-logo">
+                            <h3 class="pack-title">Tizana Relajante</h3>
+                            <p class="pack-subtitle">Frutal & Orgánica</p>
+                        </div>
+                    </div>
+                    <div class="floating-ingredients">
+                        <div class="ingredient apple" data-name="Manzana">🍎</div>
+                        <div class="ingredient strawberry" data-name="Fresa">🍓</div>
+                        <div class="ingredient flower" data-name="Lavanda">🌺</div>
+                        <div class="ingredient cinnamon" data-name="Canela">🫚</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Descripción del Producto -->
+    <section id="description" class="section product-description">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Descripción del <span class="highlight">Producto</span></h2>
+                <p class="section-subtitle">Una experiencia natural en cada taza</p>
+            </div>
+            
+            <div class="description-content">
+                <div class="description-text">
+                    <p>La <strong>Tizana Relajante Frutal</strong> es una infusión natural elaborada con una mezcla equilibrada de frutas deshidratadas, flores y especias seleccionadas cuidadosamente.</p>
+                    
+                    <div class="description-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Sabor dulce y aromático con notas florales y cítricas</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Ideal para disfrutar caliente o fría</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Diseñada para brindar sensación de bienestar y relajación</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Sin azúcares añadidos ni conservadores artificiales</span>
+                        </div>
+                    </div>
+                    
+                    <p>Cada ingrediente ha sido seleccionado por sus propiedades benéficas, creando una sinergia natural que potencia sus efectos relajantes y saludables.</p>
+                    
+                    <div class="product-info-cards">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-temperature-high"></i>
+                            </div>
+                            <h3>Preparación</h3>
+                            <p>5-10 minutos en agua caliente</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <h3>Natural</h3>
+                            <p>100% ingredientes naturales</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h3>Duración</h3>
+                            <p>2-4 meses de vida útil</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="description-image">
+                    <div class="product-visual">
+                        <div class="visual-container">
+                            <div class="visual-tea">
+                                <div class="tea-steam steam-1"></div>
+                                <div class="tea-steam steam-2"></div>
+                                <div class="tea-steam steam-3"></div>
+                                <div class="tea-cup">
+                                    <div class="tea-content">
+                                        <div class="floating-item item-1">🍎</div>
+                                        <div class="floating-item item-2">🍓</div>
+                                        <div class="floating-item item-3">🌼</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Ingredientes - VERSIÓN CORREGIDA -->
+<section id="ingredients" class="section ingredients-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Nuestros <span class="highlight">Ingredientes</span></h2>
+            <p class="section-subtitle">La esencia natural de TONATL</p>
+        </div>
+        
+        <div class="ingredients-intro">
+            <p>Cada ingrediente en nuestra Tizana Relajante Frutal ha sido cuidadosamente seleccionado por sus propiedades únicas y beneficios para la salud.</p>
+        </div>
+        
+        <div class="ingredients-container">
+            <!-- Controles de filtro -->
+            <div class="ingredients-filter">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="fruit">Frutas</button>
+                <button class="filter-btn" data-filter="flower">Flores</button>
+                <button class="filter-btn" data-filter="spice">Especias</button>
+                <button class="filter-btn" data-filter="sweetener">Endulzante</button>
+            </div>
+            
+            <!-- Grid de ingredientes - CENTRADO -->
+            <div class="ingredients-grid-container">
+                <div class="ingredients-grid">
+                    <!-- Manzanilla -->
+                    <div class="ingredient-card" data-category="flower">
+                        <div class="ingredient-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3 class="ingredient-title">Flores de Manzanilla</h3>
+                        <div class="ingredient-image">
+                            <div class="ingredient-img chamomile"></div>
+                        </div>
+                        <div class="ingredient-benefits">
+                            <span class="benefit-tag">Calmante</span>
+                            <span class="benefit-tag">Digestivo</span>
+                            <span class="benefit-tag">Ansiolítico</span>
+                        </div>
+                        <button class="ingredient-detail-btn" data-ingredient="chamomile">
+                            Ver detalles <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- Lavanda -->
+                    <div class="ingredient-card" data-category="flower">
+                        <div class="ingredient-icon">
+                            <i class="fas fa-wind"></i>
+                        </div>
+                        <h3 class="ingredient-title">Lavanda</h3>
+                        <div class="ingredient-image">
+                            <div class="ingredient-img lavender"></div>
+                        </div>
+                        <div class="ingredient-benefits">
+                            <span class="benefit-tag">Relajante</span>
+                            <span class="benefit-tag">Aromaterapia</span>
+                            <span class="benefit-tag">Sueño</span>
+                        </div>
+                        <button class="ingredient-detail-btn" data-ingredient="lavender">
+                            Ver detalles <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- Guayaba -->
+                    <div class="ingredient-card" data-category="fruit">
+                        <div class="ingredient-icon">
+                            <i class="fas fa-apple-alt"></i>
+                        </div>
+                        <h3 class="ingredient-title">Guayaba</h3>
+                        <div class="ingredient-image">
+                            <div class="ingredient-img guava"></div>
+                        </div>
+                        <div class="ingredient-benefits">
+                            <span class="benefit-tag">Inmunológico</span>
+                            <span class="benefit-tag">Antioxidante</span>
+                            <span class="benefit-tag">Energía</span>
+                        </div>
+                        <button class="ingredient-detail-btn" data-ingredient="guava">
+                            Ver detalles <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- Manzana Amarilla -->
+                    <div class="ingredient-card" data-category="fruit">
+                        <div class="ingredient-icon">
+                            <i class="fas fa-apple-alt"></i>
+                        </div>
+                        <h3 class="ingredient-title">Manzana (Amarilla)</h3>
+                        <div class="ingredient-image">
+                            <div class="ingredient-img apple"></div>
+                        </div>
+                        <div class="ingredient-benefits">
+                            <span class="benefit-tag">Sedante suave</span>
+                            <span class="benefit-tag">Digestivo</span>
+                            <span class="benefit-tag">Balance</span>
+                        </div>
+                        <button class="ingredient-detail-btn" data-ingredient="apple">
+                            Ver detalles <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    
+<!-- Fresa - CORREGIDO -->
+<div class="ingredient-card" data-category="fruit">
+    <div class="ingredient-icon">
+        <i class="fas fa-strawberry"></i>
+    </div>
+    <h3 class="ingredient-title">Fresa</h3>
+    <div class="ingredient-image">
+        <div class="ingredient-img strawberry"></div>
+    </div>
+    <div class="ingredient-benefits">
+        <span class="benefit-tag">Antioxidante</span>
+        <span class="benefit-tag">Circulación</span>
+        <span class="benefit-tag">Sensorial</span>
+    </div>
+    <button class="ingredient-detail-btn" data-ingredient="strawberry">
+        Ver detalles <i class="fas fa-chevron-right"></i>
+    </button>
+</div>
+                    
+                    <!-- Canela -->
+                    <div class="ingredient-card" data-category="spice">
+                        <div class="ingredient-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h3 class="ingredient-title">Canela</h3>
+                        <div class="ingredient-image">
+                            <div class="ingredient-img cinnamon"></div>
+                        </div>
+                        <div class="ingredient-benefits">
+                            <span class="benefit-tag">Circulación</span>
+                            <span class="benefit-tag">Metabolismo</span>
+                            <span class="benefit-tag">Calmante</span>
+                        </div>
+                        <button class="ingredient-detail-btn" data-ingredient="cinnamon">
+                            Ver detalles <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- Stevia -->
+                    <div class="ingredient-card" data-category="sweetener">
+                        <div class="ingredient-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 class="ingredient-title">Stevia Natural</h3>
+                        <div class="ingredient-image">
+                            <div class="ingredient-img stevia"></div>
+                        </div>
+                        <div class="ingredient-benefits">
+                            <span class="benefit-tag">Sin calorías</span>
+                            <span class="benefit-tag">Glucosa</span>
+                            <span class="benefit-tag">Antioxidante</span>
+                        </div>
+                        <button class="ingredient-detail-btn" data-ingredient="stevia">
+                            Ver detalles <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Sección: Beneficios Detallados -->
+    <section id="benefits" class="section benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Aportaciones y <span class="highlight">Beneficios</span></h2>
+                <p class="section-subtitle">Cómo cada ingrediente contribuye a tu bienestar</p>
+            </div>
+            
+            <div class="benefits-container">
+                <div class="benefits-accordion">
+                    <!-- Manzanilla -->
+                    <div class="benefit-item" data-ingredient="chamomile">
+                        <div class="benefit-header">
+                            <div class="benefit-icon">
+                                <i class="fas fa-spa"></i>
+                            </div>
+                            <div class="benefit-title">
+                                <h3>Flores de Manzanilla</h3>
+                                <p>Propiedades calmantes, ansiolíticas y digestivas</p>
+                            </div>
+                            <i class="fas fa-chevron-down benefit-toggle"></i>
+                        </div>
+                        <div class="benefit-content">
+                            <div class="benefit-details">
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Ayuda a relajar los músculos, aliviar el insomnio y reducir el estrés</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Favorece la digestión y disminuye la inflamación intestinal</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Propiedades calmantes naturales para el sistema nervioso</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Lavanda -->
+                    <div class="benefit-item" data-ingredient="lavender">
+                        <div class="benefit-header">
+                            <div class="benefit-icon">
+                                <i class="fas fa-wind"></i>
+                            </div>
+                            <div class="benefit-title">
+                                <h3>Lavanda</h3>
+                                <p>Relajante natural del sistema nervioso</p>
+                            </div>
+                            <i class="fas fa-chevron-down benefit-toggle"></i>
+                        </div>
+                        <div class="benefit-content">
+                            <div class="benefit-details">
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Reduce el estrés, la ansiedad y mejora la calidad del sueño</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Tiene efecto aromaterapéutico, ayudando a equilibrar el estado de ánimo</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Propiedades calmantes que promueven la relajación profunda</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Guayaba -->
+                    <div class="benefit-item" data-ingredient="guava">
+                        <div class="benefit-header">
+                            <div class="benefit-icon">
+                                <i class="fas fa-apple-alt"></i>
+                            </div>
+                            <div class="benefit-title">
+                                <h3>Guayaba</h3>
+                                <p>Refuerzo inmunológico y antioxidante natural</p>
+                            </div>
+                            <i class="fas fa-chevron-down benefit-toggle"></i>
+                        </div>
+                        <div class="benefit-content">
+                            <div class="benefit-details">
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Refuerza el sistema inmunológico</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Actúa como antioxidante natural, protegiendo las células del estrés oxidativo</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Aporta energía y mejora el estado de ánimo gracias a sus vitaminas del complejo B</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Manzana -->
+                    <div class="benefit-item" data-ingredient="apple">
+                        <div class="benefit-header">
+                            <div class="benefit-icon">
+                                <i class="fas fa-apple-alt"></i>
+                            </div>
+                            <div class="benefit-title">
+                                <h3>Manzana (Amarilla)</h3>
+                                <p>Sedante suave y apoyo digestivo</p>
+                            </div>
+                            <i class="fas fa-chevron-down benefit-toggle"></i>
+                        </div>
+                        <div class="benefit-content">
+                            <div class="benefit-details">
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Tiene efecto suavemente sedante, ideal para infusiones relajantes</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Rica en pectina, que ayuda a la digestión</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Su sabor dulce y aroma equilibran la mezcla de frutas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Fresa -->
+                    <div class="benefit-item" data-ingredient="strawberry">
+                        <div class="benefit-header">
+                            <div class="benefit-icon">
+                                <i class="fas fa-strawberry"></i>
+                            </div>
+                            <div class="benefit-title">
+                                <h3>Fresa</h3>
+                                <p>Antioxidante y efecto sensorial positivo</p>
+                            </div>
+                            <i class="fas fa-chevron-down benefit-toggle"></i>
+                        </div>
+                        <div class="benefit-content">
+                            <div class="benefit-details">
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Aporta antioxidantes que combaten el estrés celular</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Mejora la circulación y ayuda a mantener un sistema nervioso sano</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Su aroma frutal tiene un efecto sensorial positivo y relajante</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Canela -->
+                    <div class="benefit-item" data-ingredient="cinnamon">
+                        <div class="benefit-header">
+                            <div class="benefit-icon">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <div class="benefit-title">
+                                <h3>Canela</h3>
+                                <p>Estimulante circulatorio y calmante natural</p>
+                            </div>
+                            <i class="fas fa-chevron-down benefit-toggle"></i>
+                        </div>
+                        <div class="benefit-content">
+                            <div class="benefit-details">
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Estimula la circulación y mejora el metabolismo</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Su aroma y sabor tienen efectos calmantes y reconfortantes</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Ayuda a reducir la ansiedad por alimentos dulces gracias a su aroma cálido</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Stevia -->
+                    <div class="benefit-item" data-ingredient="stevia">
+                        <div class="benefit-header">
+                            <div class="benefit-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="benefit-title">
+                                <h3>Stevia Natural</h3>
+                                <p>Endulzante natural sin calorías</p>
+                            </div>
+                            <i class="fas fa-chevron-down benefit-toggle"></i>
+                        </div>
+                        <div class="benefit-content">
+                            <div class="benefit-details">
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Es un endulzante natural sin calorías</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Ayuda a regular los niveles de glucosa en sangre</span>
+                                </div>
+                                <div class="benefit-point">
+                                    <i class="fas fa-check"></i>
+                                    <span>Tiene propiedades antioxidantes y puede contribuir a la relajación sin aumentar el azúcar en la bebida</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="benefits-visual">
+                    <div class="benefits-chart">
+                        <h3 class="chart-title">Beneficios Principales</h3>
+                        <div class="chart-container">
+                            <div class="chart-bar" data-benefit="Relajación" data-value="95">
+                                <div class="bar-label">Relajación</div>
+                                <div class="bar-fill"></div>
+                                <div class="bar-value">95%</div>
+                            </div>
+                            <div class="chart-bar" data-benefit="Digestión" data-value="85">
+                                <div class="bar-label">Digestión</div>
+                                <div class="bar-fill"></div>
+                                <div class="bar-value">85%</div>
+                            </div>
+                            <div class="chart-bar" data-benefit="Sistema Inmunológico" data-value="80">
+                                <div class="bar-label">Inmunológico</div>
+                                <div class="bar-fill"></div>
+                                <div class="bar-value">80%</div>
+                            </div>
+                            <div class="chart-bar" data-benefit="Antioxidante" data-value="90">
+                                <div class="bar-label">Antioxidante</div>
+                                <div class="bar-fill"></div>
+                                <div class="bar-value">90%</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="benefits-summary">
+                        <h3 class="summary-title">Efecto Integral</h3>
+                        <p class="summary-text">La combinación única de estos 7 ingredientes crea un efecto sinérgico que potencia los beneficios individuales, ofreciendo una experiencia completa de bienestar físico y emocional.</p>
+                        
+                        <div class="summary-tags">
+                            <span class="summary-tag">Calmante Natural</span>
+                            <span class="summary-tag">Digestivo</span>
+                            <span class="summary-tag">Refuerzo Inmunológico</span>
+                            <span class="summary-tag">Reductor de Estrés</span>
+                            <span class="summary-tag">Antioxidante</span>
+                            <span class="summary-tag">Mejora del Sueño</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Preparación -->
+    <section id="preparation" class="section preparation-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Cómo <span class="highlight">Preparar</span> tu Tizana</h2>
+                <p class="section-subtitle">Disfruta de la experiencia completa en simples pasos</p>
+            </div>
+            
+            <div class="preparation-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Agitar y Medir</h3>
+                        <p class="step-description">Después de agitar el producto, coloca una porción de la mezcla (aproximadamente 2 cucharadas) en tu taza o tetera.</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-spoon"></i>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Agua Caliente</h3>
+                        <p class="step-description">Vierte agua caliente (no hirviendo, aproximadamente 85°C) sobre la mezcla.</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-temperature-high"></i>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Reposar</h3>
+                        <p class="step-description">Deja reposar de 5 a 10 minutos para que los sabores y propiedades se liberen completamente.</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Disfrutar</h3>
+                        <p class="step-description">Sirve y disfruta caliente. También puedes enfriarla para una refrescante bebida fría.</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="preparation-tips">
+                <h3 class="tips-title">Consejos para una mejor experiencia</h3>
+                <div class="tips-grid">
+                    <div class="tip">
+                        <div class="tip-icon">
+                            <i class="fas fa-honey-pot"></i>
+                        </div>
+                        <h4>Endulza naturalmente</h4>
+                        <p>Puedes añadir miel, azúcar morena o más stevia si prefieres un sabor más dulce.</p>
+                    </div>
+                    
+                    <div class="tip">
+                        <div class="tip-icon">
+                            <i class="fas fa-snowflake"></i>
+                        </div>
+                        <h4>Versión fría</h4>
+                        <p>Para tizana fría, prepara como indicado y deja enfriar en refrigerador. Añade hielos al servir.</p>
+                    </div>
+                    
+                    <div class="tip">
+                        <div class="tip-icon">
+                            <i class="fas fa-lemon"></i>
+                        </div>
+                        <h4>Toque cítrico</h4>
+                        <p>Añade una rodaja de limón o naranja para realzar los sabores frutales.</p>
+                    </div>
+                    
+                    <div class="tip">
+                        <div class="tip-icon">
+                            <i class="fas fa-mortar-pestle"></i>
+                        </div>
+                        <h4>Mezcla uniforme</h4>
+                        <p>Antes de usar, agita ligeramente el empaque para asegurar una mezcla homogénea de ingredientes.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="preparation-cta">
+                <h3>¿Listo para disfrutar de tu pausa perfecta?</h3>
+                <p>Ordena tu Tizana Relajante Frutal y experimenta el bienestar en cada sorbo.</p>
+                <div class="cta-buttons">
+                    <a href="index.html#contact" class="btn-primary">Contáctanos para ordenar</a>
+                    <a href="proceso.html" class="btn-secondary">Ver proceso de producción</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para detalles de ingredientes -->
+    <div class="ingredient-modal-overlay">
+        <div class="ingredient-modal">
+            <button class="ingredient-modal-close">&times;</button>
+            <div class="ingredient-modal-content">
+                <!-- El contenido se llena dinámicamente con JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="index.html" class="footer-logo">
+                    <img src="Copia de logo.png" alt="TONATL Logo" class="footer-logo-img">
+                    <span class="logo-text">TONATL</span>
+                </a>
+                <p class="footer-slogan">Tu pausa perfecta hecha de frutas y flores</p>
+                
+                <div class="footer-links">
+                    <a href="index.html" class="footer-link">Inicio</a>
+                    <a href="#description" class="footer-link">Producto</a>
+                    <a href="index.html#contact" class="footer-link">Contacto</a>
+                    <a href="proceso.html" class="footer-link">Proceso</a>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/tonatl_?igsh=a2Q5amMxaXpqMmc%3D&utm_source=qr" target="_blank" class="social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+                
+                <p class="footer-copyright">© 2026 TONATL. Todos los derechos reservados.</p>
+                <p class="footer-note">Proyecto estudiantil del CECyT N° 13</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="producto-script.js"></script>
+</body>
+</html>
